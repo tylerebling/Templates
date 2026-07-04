@@ -6,6 +6,7 @@
   "version": 1,
   "description": "Connect a customer-owned domain (www subdomain) to their LifeCoachIQ Website Studio site.",
   "variableDescription": "targetHost = the LifeCoachIQ hosting target the www CNAME points to; verificationToken = ownership proof value.",
+  "syncPubKeyDomain": "lifecoachiq.co",
   "syncRedirectDomain": "ora-billing-guide.vercel.app",
   "syncBlock": false,
   "shared": false,
