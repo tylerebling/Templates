@@ -1,0 +1,26 @@
+{
+  "providerId": "lifecoachiq.co",
+  "providerName": "LifeCoachIQ",
+  "serviceId": "coach-website",
+  "serviceName": "LifeCoachIQ Website",
+  "version": 1,
+  "description": "Connect a customer-owned domain (www subdomain) to their LifeCoachIQ Website Studio site.",
+  "variableDescription": "targetHost = the LifeCoachIQ hosting target the www CNAME points to; verificationToken = ownership proof value.",
+  "syncRedirectDomain": "ora-billing-guide.vercel.app",
+  "syncBlock": false,
+  "shared": false,
+  "records": [
+    {
+      "type": "CNAME",
+      "host": "www",
+      "pointsTo": "%targetHost%",
+      "ttl": 3600
+    },
+    {
+      "type": "TXT",
+      "host": "_pp-domain-verification",
+      "data": "pp-domain-verification=%verificationToken%",
+      "ttl": 3600
+    }
+  ]
+}
